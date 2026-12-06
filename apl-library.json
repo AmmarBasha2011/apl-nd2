@@ -1,0 +1,20 @@
+{
+  "name": "nd2",
+  "package": "nd2",
+  "version": "1.0.0",
+  "title": "مكتبة nd2 — مكتبة nd2 للغة APL للغة APL",
+  "description": "مكتبة nd2 للغة APL. كلمات عربية للغة APL تلف حزمة nd2.",
+  "entry": "nd2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nd2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nd2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nd2"
+}
