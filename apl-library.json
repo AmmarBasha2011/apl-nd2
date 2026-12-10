@@ -3,7 +3,7 @@
  "package": "nd2",
  "version": "1.0.0",
  "title": "مكتبة nd2 للغة APL",
- "description": "مكتبة nd2 للغة APL. كلمات عربية للغة APL تلف حزمة nd2.",
+ "description": "قراءة ملفات nd2 من مجهر Nikon بأسماء عربية: هياكل البيانات ومؤشراتها.",
  "entry": "nd2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
